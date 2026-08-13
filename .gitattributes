@@ -1,0 +1,6 @@
+# ATOK 一括登録用テキストは UTF-16LE + BOM / CRLF。改行変換が入ると壊れる
+dict/**/*.txt binary
+
+dict/**/*.tsv text eol=lf
+*.md text eol=lf
+LICENSE-docs.txt text eol=lf
